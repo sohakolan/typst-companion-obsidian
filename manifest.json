@@ -1,0 +1,9 @@
+{
+	"id": "typst-math-snippet",
+	"name": "Typst Math Snippet",
+	"version": "0.1.0",
+	"minAppVersion": "1.0.0",
+	"description": "Snippets Typst en français pour les maths, à insérer depuis la palette de commandes. Rendu assuré par Typst Mate.",
+	"author": "local",
+	"isDesktopOnly": false
+}
